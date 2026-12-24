@@ -11,7 +11,7 @@ const app = express();
 const startServer = async () => {
   try {
     await sequelize.authenticate();
-    //  await sequelize.sync();
+    await sequelize.sync();
     console.log("Database connected and synchronized successfully.");
 
     app.use(express.json());
